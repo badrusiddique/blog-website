@@ -10,7 +10,7 @@
     "test:integration": "jest tests/integration --detectOpenHandles --forceExit",
     "test:watch": "jest --watch"
   },
-  "author": "Prashant0664",
+  "author": "badrusiddique",
   "license": "MIT",
   "dependencies": {
     "@react-oauth/google": "^0.12.1",

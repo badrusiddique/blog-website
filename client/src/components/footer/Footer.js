@@ -9,16 +9,16 @@ function Footer() {
           <h3>Products</h3>
           <ul>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Pricing</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Pricing</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Customer</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Customer</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Docs</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Docs</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Blog</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Blog</a>
             </li>
             <li>
               <a href="https://mail-senderprojectv1.vercel.app" className="subfot">Request a Demo</a>
@@ -29,16 +29,16 @@ function Footer() {
           <h3>About Us</h3>
           <ul>
             <li>
-              <a href="https://portfolio-prashant-xi.vercel.app/" className="subfot">Our Story</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Our Story</a>
             </li>
             <li>
-              <a href="https://portfolio-prashant-xi.vercel.app/" className="subfot">Our Team</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Our Team</a>
             </li>
             <li>
-              <a href="https://portfolio-prashant-xi.vercel.app/" className="subfot">Our Mission</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Our Mission</a>
             </li>
             <li>
-              <a href="https://portfolio-prashant-xi.vercel.app/" className="subfot">Our Vision</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Our Vision</a>
             </li>
             <li>
               <a href="https://mail-senderprojectv1.vercel.app" className="subfot">Contact Us</a>
@@ -49,19 +49,19 @@ function Footer() {
           <h3>Resources</h3>
           <ul>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Blog</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Blog</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Whitepapers</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Whitepapers</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Webinars</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Webinars</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Case Studies</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Case Studies</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">FAQs</a>
+              <a href="https://github.com/badrusiddique" className="subfot">FAQs</a>
             </li>
           </ul>
         </div>
@@ -69,23 +69,23 @@ function Footer() {
           <h3>Connect With Us</h3>
           <ul>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">Instagram</a>
+              <a href="https://github.com/badrusiddique" className="subfot">Instagram</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">LinkedIn</a>
+              <a href="https://github.com/badrusiddique" className="subfot">LinkedIn</a>
             </li>
             <li>
-              <a href="https://github.com/Prashant0664" className="subfot">YouTube</a>
+              <a href="https://github.com/badrusiddique" className="subfot">YouTube</a>
             </li>
           </ul>
         </div>
       </div>
       <div className="footer-info">
         <p>
-          &copy; 2021-2025 @ Made By <a href="https://github.com/Prashant0664" target="_blank">Prashant</a>
+          &copy; 2021-2026 @ Made By <a href="https://github.com/badrusiddique" target="_blank">badrusiddique</a>
         </p>
         <p>
-          For any issue kindly send mail to <a type="mail" href="mailto:prashant201103@gmail.com"> prashant201103@gmail.com </a>
+          For any issue kindly send mail to <a type="mail" href="mailto:badrusiddique@users.noreply.github.com"> badrusiddique@users.noreply.github.com </a>
         </p>
       </div>
     </footer>
